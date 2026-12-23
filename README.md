@@ -1,0 +1,2 @@
+# foquitos
+Home lab environment
