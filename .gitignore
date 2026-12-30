@@ -1,0 +1,99 @@
+# ==========================================
+# TypeScript / JavaScript / pnpm
+# ==========================================
+node_modules/
+dist/
+build/
+out/
+.turbo/
+.next/
+.nuxt/
+.vite/
+*.tsbuildinfo
+.eslintcache
+.biome/
+coverage/
+*.log
+npm-debug.log*
+pnpm-debug.log*
+
+# ==========================================
+# Rust (Cargo)
+# ==========================================
+target/
+**/*.rs.bk
+*.pdb
+
+# ==========================================
+# Go
+# ==========================================
+# Binaries for programs and plugins
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Test binary, built with `go test -c`
+*.test
+
+# Output of the go coverage tool
+*.out
+coverage.txt
+
+# ==========================================
+# C / C++ (CMake / Meson / Compilers)
+# ==========================================
+# Build directories (out-of-source builds)
+build-*/
+cmake-build-*/
+meson-private/
+meson-logs/
+meson-info/
+
+# Compiled Object files & Archives
+*.o
+*.obj
+*.lo
+*.slo
+*.a
+*.lib
+*.la
+*.lai
+
+# Precompiled Headers & Debug Symbols
+*.gch
+*.pch
+*.dSYM/
+*.su
+*.idb
+
+# CMake / Ninja / Clangd generated files
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+build.ninja
+.ninja_deps
+.ninja_log
+compile_commands.json
+.cache/
+
+# ==========================================
+# Environment, OS & Editors
+# ==========================================
+.env
+.env.*
+!.env.example
+
+.DS_Store
+Thumbs.db
+
+# Editors (keep shared workspace configs if needed)
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+.idea/
+*.swp
+*.swo
+*~
